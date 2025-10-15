@@ -1,0 +1,86 @@
+.xshot-action-slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-xshot-wrapper="true"] {
+  position: relative;
+}
+
+[data-xshot-wrapper="true"][data-xshot-hidden="true"] {
+  background-color: var(--xshot-slot-bg, transparent);
+  border-radius: 999px;
+}
+
+[data-xshot-wrapper="true"][data-xshot-hidden="true"] .xshot-button {
+  visibility: hidden;
+}
+
+.xshot-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(29, 155, 240, 0.4);
+  background: rgba(29, 155, 240, 0.08);
+  color: rgb(29, 155, 240);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.1s ease, color 0.2s ease;
+}
+
+.xshot-button:hover {
+  background: rgba(29, 155, 240, 0.18);
+  border-color: rgba(29, 155, 240, 0.5);
+}
+
+.xshot-button:focus-visible {
+  outline: 2px solid rgba(29, 155, 240, 0.9);
+  outline-offset: 2px;
+}
+
+.xshot-button:active {
+  transform: scale(0.96);
+}
+
+.xshot-button--busy {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.xshot-button--success {
+  color: rgb(34, 197, 94);
+  border-color: rgba(34, 197, 94, 0.45);
+  background: rgba(34, 197, 94, 0.1);
+}
+
+.xshot-button--error {
+  color: rgb(248, 113, 113);
+  border-color: rgba(248, 113, 113, 0.45);
+  background: rgba(248, 113, 113, 0.1);
+}
+
+.xshot-button__icon {
+  display: inline-flex;
+}
+
+.xshot-button__icon svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.xshot-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
